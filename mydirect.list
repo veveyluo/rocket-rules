@@ -1,0 +1,153 @@
+# 个人国内直连补漏集（AI 助手维护，报漏即推，无定时任务）
+# 来源：Shadowrocket 请求日志漏网整理 + 用户报漏
+# UPDATED: 2026-09-28b
+DOMAIN-SUFFIX,cn
+DOMAIN-SUFFIX,jin10.com
+DOMAIN-KEYWORD,jin10
+DOMAIN-SUFFIX,10jqka.com.cn
+DOMAIN-SUFFIX,10jqka.com
+DOMAIN-SUFFIX,iwencai.com
+DOMAIN-KEYWORD,10jqka
+DOMAIN-KEYWORD,tonghuashun
+DOMAIN-KEYWORD,iwencai
+DOMAIN-SUFFIX,qq.com
+DOMAIN-SUFFIX,123ths.com
+DOMAIN-SUFFIX,5ifund.com
+DOMAIN-SUFFIX,touzime.com
+DOMAIN-SUFFIX,hxkba.com
+# --- 2026-09-28 国内常用批量补漏（审计69域名后新增）---
+DOMAIN-SUFFIX,jd.com
+DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,toutiao.com
+DOMAIN-SUFFIX,xiaohongshu.com
+DOMAIN-SUFFIX,meituan.com
+DOMAIN-SUFFIX,didichuxing.com
+DOMAIN-SUFFIX,yangkeduo.com
+DOMAIN-SUFFIX,zhihu.com
+DOMAIN-SUFFIX,163.com
+DOMAIN-SUFFIX,126.com
+DOMAIN-SUFFIX,netease.com
+DOMAIN-SUFFIX,youdao.com
+DOMAIN-SUFFIX,douyu.com
+DOMAIN-SUFFIX,huya.com
+DOMAIN-SUFFIX,xunlei.com
+DOMAIN-SUFFIX,xiaomi.com
+DOMAIN-SUFFIX,mi.com
+DOMAIN-SUFFIX,huawei.com
+DOMAIN-SUFFIX,vip.com
+DOMAIN-SUFFIX,suning.com
+DOMAIN-SUFFIX,58.com
+DOMAIN-SUFFIX,lianjia.com
+DOMAIN-SUFFIX,ctrip.com
+DOMAIN-SUFFIX,xiecheng.com
+DOMAIN-SUFFIX,qunar.com
+DOMAIN-SUFFIX,amap.com
+DOMAIN-SUFFIX,dianping.com
+DOMAIN-SUFFIX,hupu.com
+DOMAIN-SUFFIX,dongqiudi.com
+DOMAIN-SUFFIX,csdn.net
+DOMAIN-SUFFIX,gitee.com
+DOMAIN-SUFFIX,ithome.com
+DOMAIN-SUFFIX,dingtalk.com
+DOMAIN-SUFFIX,maoyan.com
+DOMAIN-SUFFIX,dewu.com
+DOMAIN-SUFFIX,ele.me
+DOMAIN-SUFFIX,keep.com
+DOMAIN-SUFFIX,4399.com
+DOMAIN-SUFFIX,ly.com
+DOMAIN-SUFFIX,tongcheng.com
+DOMAIN-SUFFIX,mafengwo.com
+DOMAIN-SUFFIX,qyer.com
+DOMAIN-SUFFIX,zhibo8.cc
+DOMAIN-SUFFIX,douban.com
+DOMAIN-SUFFIX,guokr.com
+DOMAIN-SUFFIX,frdic.com
+DOMAIN-SUFFIX,eudic.net
+DOMAIN-SUFFIX,lanzou.com
+DOMAIN-SUFFIX,123pan.com
+DOMAIN-SUFFIX,aliyundrive.com
+DOMAIN-SUFFIX,tencent.com
+DOMAIN-SUFFIX,weiyun.com
+DOMAIN-SUFFIX,kuaishou.com
+DOMAIN-SUFFIX,jianshu.com
+DOMAIN-SUFFIX,sohu.com
+DOMAIN-SUFFIX,bilibili.com
+DOMAIN-SUFFIX,baidu.com
+DOMAIN-SUFFIX,taobao.com
+DOMAIN-SUFFIX,alipay.com
+DOMAIN-SUFFIX,ximalaya.com
+DOMAIN-SUFFIX,kugou.com
+DOMAIN-SUFFIX,fliggy.com
+DOMAIN-SUFFIX,zhuanzhuan.com
+# --- 2026-09-28 米游社补漏 ---
+DOMAIN-SUFFIX,mihoyo.com
+DOMAIN-SUFFIX,miyoushe.com
+# --- 2026-09-28 360系补漏（智慧生活等）---
+DOMAIN-SUFFIX,360.com
+DOMAIN-SUFFIX,qihoo.com
+DOMAIN-SUFFIX,so.com
+# --- 2026-09-28 网盘系补漏 ---
+DOMAIN-SUFFIX,alipan.com
+DOMAIN-SUFFIX,jianguoyun.com
+DOMAIN-SUFFIX,115.com
+DOMAIN-SUFFIX,139.com
+# --- 2026-09-28 小红书CDN补漏 ---
+DOMAIN-SUFFIX,xhscdn.com
+# --- 2026-09-28 小天才(imoo)补漏 ---
+DOMAIN-SUFFIX,imoo.com
+# --- 2026-09-28 终审：大厂CDN域补漏 ---
+DOMAIN-SUFFIX,360buyimg.com
+DOMAIN-SUFFIX,meituan.net
+DOMAIN-SUFFIX,zhimg.com
+DOMAIN-SUFFIX,bdstatic.com
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,douyinstatic.com
+DOMAIN-SUFFIX,pddpic.com
+DOMAIN-SUFFIX,xmcdn.com
+DOMAIN-SUFFIX,doubanio.com
+DOMAIN-SUFFIX,qunarzz.com
+DOMAIN-SUFFIX,c-ctrip.com
+DOMAIN-SUFFIX,elemecdn.com
+DOMAIN-SUFFIX,didistatic.com
+DOMAIN-SUFFIX,yximgs.com
+DOMAIN-SUFFIX,pstatp.com
+# --- 2026-09-28 字节系兄弟域补漏（头条日志实锤）---
+DOMAIN-SUFFIX,toutiaoapi.com
+DOMAIN-SUFFIX,ecombdapi.com
+DOMAIN-SUFFIX,zijieapi.com
+DOMAIN-SUFFIX,baike.com
+DOMAIN-SUFFIX,byteimg.com
+DOMAIN-SUFFIX,toutiaovod.com
+DOMAIN-SUFFIX,bytedanceapi.com
+DOMAIN-SUFFIX,toutiaostatic.com
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,ixigua.com
+DOMAIN-SUFFIX,jinritoutiao.com
+# --- 2026-09-28 头条日志二轮：广告SDK域 ---
+DOMAIN-SUFFIX,qiezibenpao.com
+# --- 2026-09-28 国内App通用推送/统计SDK（贴吧等启动链路）---
+DOMAIN-SUFFIX,jpush.cn
+DOMAIN-SUFFIX,jiguang.cn
+DOMAIN-SUFFIX,getui.com
+DOMAIN-SUFFIX,igexin.com
+DOMAIN-SUFFIX,umeng.com
+DOMAIN-SUFFIX,umengcloud.com
+DOMAIN-SUFFIX,talkingdata.com
+DOMAIN-SUFFIX,cnzz.com
+# --- 2026-09-28 搜狗系（输入法/手机助手ws通道）---
+DOMAIN-SUFFIX,sogou.com
+# --- 2026-09-28 05:31日志：中盈投顾API+国内P2P节点 ---
+DOMAIN-SUFFIX,zhongyingtougu.com
+DOMAIN-SUFFIX,kuiniuca.com
+# --- 2026-09-28 美团公司域（Logan埋点SDK）---
+DOMAIN-SUFFIX,sankuai.com
+# --- 2026-09-28 微信直播CDN+小程序网关 ---
+DOMAIN-SUFFIX,wxlivecdn.com
+DOMAIN-SUFFIX,wxgateway.com
+# --- 2026-09-28 腾讯CDN（cdntips，微信媒体分发）---
+DOMAIN-SUFFIX,cdntips.net
+# --- 2026-09-28 腾讯直播家族（视频号/MLVB信令）---
+DOMAIN-SUFFIX,tlivesource.com
+DOMAIN-SUFFIX,tlivedns.com
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,haoluo.com
